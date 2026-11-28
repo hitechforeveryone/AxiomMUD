@@ -1,9 +1,9 @@
 # AxiomMUD Engine
 
-## Current Stable Version 07051  - Vision Handler
-## Current Dev Stable Version 07052 - Room Terrains (Movement costs), Idle/Timeout Updates, Bank (vault size) and Buy (player encumbered) updates for Encumbered
-## Current Dev Working Version 07052
-## Current Playable Version v07051
+## Current Stable Version 07056  - Vision Handler
+## Current Dev Stable Version 07056 - Perm Spell(FS/Sanc) Affects, Perm Damage Aura Affects
+## Current Dev Working Version 07056
+## Current Playable Version v07056
 
 * Java code-base, flat-file data storage.
 

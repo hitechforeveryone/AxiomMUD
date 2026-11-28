@@ -1,6 +1,6 @@
 # AxiomMUD Engine
 
-## Current Stable Version 07056  - Vision Handler
+## Current Stable Version 07056  - Perm Spell(FS/Sanc) Affects, Perm Damage Aura Affects
 ## Current Dev Stable Version 07056 - Perm Spell(FS/Sanc) Affects, Perm Damage Aura Affects
 ## Current Dev Working Version 07056
 ## Current Playable Version v07056

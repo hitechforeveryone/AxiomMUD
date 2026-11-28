@@ -50,6 +50,8 @@ Overall, AxiomMUD is a modern reinterpretation of classic Diku/Circle-style MUD 
 ## Please Compile to Run/Play
 
 * `/src/server/Server.java` - Runs the AxiomMUD server that clients connect to. Requires Read/Write permissions for file operations including player saves, world creation/editing, zones, rooms, mobs, objects, and scripts.
+* `/src/client/Client.java` - Optional command-line client for connecting and playing through a terminal or IDE console.
+
 
 ## CHANGELOG
 	#VERSION: v07.0.56
@@ -402,5 +404,3 @@ Overall, AxiomMUD is a modern reinterpretation of classic Diku/Circle-style MUD 
 
 
 
-
-* `/src/client/Client.java` - Optional command-line client for connecting and playing through a terminal or IDE console.

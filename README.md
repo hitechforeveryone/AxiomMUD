@@ -1,8 +1,8 @@
 # AxiomMUD Engine
 
 ## Current Stable Version 07056  - Perm Spell(FS/Sanc) Affects, Perm Damage Aura Affects
-## Current Dev Stable Version 07056 - Perm Spell(FS/Sanc) Affects, Perm Damage Aura Affects
-## Current Dev Working Version 07056
+## Current Dev Stable Version 07057 - Approval System, Player Creation updates
+## Current Dev Working Version 07057
 ## Current Playable Version v07056
 
 * Java code-base, flat-file data storage.
